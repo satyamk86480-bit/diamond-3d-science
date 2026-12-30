@@ -1,6 +1,6 @@
 # Diamond 3D science explainer — visual source
 
-> **Source snapshot:** [Download the complete source archive](diamond-3d-science-source.zip), then extract it. The ZIP preserves the original code folder structure and included notices. SHA-256: `28bc7ec65db672d5869f386f9206f556c059607de293d2a67667a6a04de34746`. Root-level source files are also visible directly in this repository.
+> **Source snapshot:** [Download the complete source archive](diamond-3d-science-source.zip), then extract it. The ZIP preserves the original code folder structure and included notices. SHA-256: `28bc7ec65db672d5869f386f9206f556c059607de293d2a67667a6a04de34746`. The complete source is inside the ZIP. Extract it before following the instructions below.
 
 A 24-second animated science demonstration with procedural Blender meshes and a custom EGL OpenGL rasterizer. The reaction and flames are schematic visual illustrations, not experimental instructions. The scientific context is carbon oxidation in oxygen; actual combustion conditions vary.
 
